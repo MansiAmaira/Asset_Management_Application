@@ -1,0 +1,124 @@
+
+
+# 📘 Assignment — Asset Management Application – Technical Specification
+
+## 📝 Technology Stack
+
+- Frontend / Backend: [ASP.NET](http://asp.net/) Blazor (Blazor Server preferred)
+- ORM: Entity Framework Core
+- Micro ORM: Dapper (for high-performance read-only queries)
+- Database: Microsoft SQL Server
+- Authentication: [ASP.NET](http://asp.net/) Identity (or lightweight equivalent)
+- Architecture: Layered (UI, Business Logic, Data Access)
+
+## 🔐 Authentication & Access Control
+
+- Single-user login only
+- No user registration or multi-user support
+- Credentials to be configured manually during deployment
+- Simple login page with session-based authentication
+- Use [ASP.NET](http://asp.net/) Identity or a minimal alternative
+
+## 👥 Employee Management
+
+Features:
+
+- Add, Edit, Delete, and View employees
+
+Fields:
+
+- Employee ID (Auto-generated)
+- Full Name
+- Department
+- Email
+- Phone Number
+- Designation
+- Status (Active / Inactive)
+
+## 💼 Asset Management
+
+Features:
+
+- Maintain a centralized asset list (Add, Edit, Delete)
+
+Fields:
+
+- Asset ID (Auto-generated)
+- Asset Name
+- Asset Type (string)
+- Make/Model
+- Serial Number
+- Purchase Date
+- Warranty Expiry Date
+- Condition (New, Good, Needs Repair, Damaged)
+- Status (Available, Assigned, Under Repair, Retired)
+- Is Spare (Yes / No)
+- Specifications / Details (Free text)
+
+## 💻 Asset Inventory Dashboard
+
+### Asset Assignment
+
+Features:
+
+- Assign assets to employees (only assets with status = Available)
+- Maintain full assignment history
+
+Assignment History Fields:
+
+- Asset ID
+- Employee ID
+- Assigned Date
+- Returned Date (optional)
+- Notes (optional)
+
+### Overview Widgets:
+
+- Total assets
+- Assets by type
+- Assigned assets
+- Available assets
+- Under repair
+- Retired
+- Spare assets
+
+Features:
+
+- Search/filter by:
+    - Asset Type
+    - Status
+    - Serial Number
+    - Assigned Employee
+- Sortable, paginated asset list
+- Optional export to Excel or CSV
+
+## 📊 Reports & Logs (optional)
+
+- Asset assignment history (per employee and per asset)
+- Assets nearing warranty expiry
+- Logs of asset status changes and assignment history
+
+## ☑️ Demo Requirements
+
+- Seed sample data for testing/demo
+- Desktop-focused responsive UI
+- Error handling and input validation
+- Provide SQL Server DB setup via EF Core migrations or SQL scripts
+- Admin login credentials to be included in documentation
+- Use Entity Framework Core for all standard CRUD and transactions
+- Use Dapper for performance-sensitive queries and reporting
+- Follow a clean layered architecture separating:
+    - UI Layer
+    - Business Logic Layer
+    - Data Access Layer
+
+## 📦 Deliverables
+
+- Full source code (clean, well-commented, maintainable)
+- EF Core migrations or SQL scripts
+- Admin credentials for initial login
+- Brief documentation (overview, instructions)(optional)
+
+
+
+
